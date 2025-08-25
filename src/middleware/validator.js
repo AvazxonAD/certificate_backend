@@ -6,15 +6,11 @@ const validator = (controllerMethod, schema) => {
           body: req.body,
           params: req.params,
           query: req.query,
-          headers: req.headers
+          headers: req.headers,
         });
 
         if (error) {
-          return res.status(400).json({
-            success: false,
-            message: error.details[0].message,
-            field: error.details[0].path.join('.')
-          });
+          return res.error(req.t(error.details[0].message) || error.details[0].message, 400, { field: error.details[0].path.join(".") });
         }
 
         // Validated data ni req ga assign qilish

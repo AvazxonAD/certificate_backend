@@ -1,0 +1,53 @@
+{
+  "validation": {
+    "username": {
+      "min": "Username kamida 3 ta belgi bo'lishi kerak",
+      "max": "Username 50 ta belgidan oshmasligi kerak",
+      "required": "Username majburiy maydon"
+    },
+    "password": {
+      "min": "Parol bo'sh bo'lmasligi kerak",
+      "min_register": "Parol kamida 3 ta belgi bo'lishi kerak",
+      "required": "Parol majburiy maydon"
+    },
+    "fio": {
+      "min": "FIO kamida 2 ta belgi bo'lishi kerak",
+      "max": "FIO 100 ta belgidan oshmasligi kerak",
+      "required": "FIO majburiy maydon"
+    },
+    "id": {
+      "type": "ID raqam bo'lishi kerak",
+      "integer": "ID butun son bo'lishi kerak",
+      "min": "ID 1 dan katta bo'lishi kerak",
+      "required": "ID majburiy parametr"
+    }
+  },
+  "auth": {
+    "login_success": "Login muvaffaqiyatli",
+    "login_error": "Login xatosi",
+    "register_success": "Foydalanuvchi muvaffaqiyatli yaratildi",
+    "register_error": "Register xatosi",
+    "profile_error": "Profile olishda xato",
+    "user_updated": "Foydalanuvchi yangilandi",
+    "user_update_error": "Foydalanuvchini yangilashda xato",
+    "user_deleted": "Foydalanuvchi o'chirildi",
+    "user_delete_error": "Foydalanuvchini o'chirishda xato",
+    "users_fetch_error": "Foydalanuvchilarni olishda xato",
+    "token_valid": "Token yaroqli",
+    "token_invalid": "Token yaroqsiz",
+    "token_not_found": "Token topilmadi",
+    "unauthorized": "Ruxsat berilmagan",
+    "user_not_found": "Foydalanuvchi topilmadi",
+    "user_blocked": "Foydalanuvchi bloklangan",
+    "wrong_password": "Noto'g'ri parol",
+    "username_exists": "Bu username allaqachon mavjud",
+    "token_creation_error": "Token yaratilmadi",
+    "admin_required": "Admin huquqi talab qilinadi",
+    "server_error": "Server xatosi"
+  },
+  "common": {
+    "success": "Muvaffaqiyatli",
+    "error": "Xatolik yuz berdi",
+    "internal_server_error": "Server xatosi"
+  }
+}
